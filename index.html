@@ -1,0 +1,16 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PARSA AI</title>
+<link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap"><link rel="stylesheet" href="style.css"></head><body>
+<main id="login" hidden><img src="assets/logo.svg" width="72" alt=""><h1>PARSA AI</h1>
+<p>PARSA AI یک دستیار هوشمند فارسی است که برای کمک به یادگیری، برنامه‌نویسی، نوشتن، تحقیق و پاسخ‌گویی طراحی شده است.</p>
+<form id="lf"><input name="name" placeholder="نام کاربری" autocomplete="username" required><input name="pass" type="password" placeholder="رمز عبور" autocomplete="current-password" required><button class="primary">ورود</button></form>
+<small>ورود فقط با دعوت. نسخهٔ ۱٫۰</small></main>
+<div id="app" hidden>
+<aside id="side"><button id="new" class="primary">مکالمهٔ جدید</button><input id="search" placeholder="جست‌وجوی مکالمات"><ul id="list"></ul></aside>
+<section><header><button id="menu" aria-label="نوار کناری">☰</button><img src="assets/logo.svg" width="30" alt=""><b>PARSA AI</b><span id="status"></span><button id="adminBtn" hidden>مدیریت</button><button id="setBtn">تنظیمات</button></header>
+<div id="msgs" aria-live="polite"></div>
+<form id="cf"><textarea id="text" rows="2" maxlength="8000" placeholder="پیامت را بنویس…"></textarea><button type="button" id="clear">پاک کردن</button><button class="primary" id="send">ارسال</button></form></section></div>
+<dialog id="set"><h2>تنظیمات</h2><p id="who"></p><label><input type="checkbox" id="light"> تم روشن</label><label><input type="checkbox" id="still"> خاموش کردن انیمیشن‌ها</label><label>اندازهٔ متن <input type="range" id="size" min="14" max="20"></label>
+<form id="pf"><input name="old" type="password" placeholder="رمز فعلی" required><input name="pass" type="password" placeholder="رمز جدید (حداقل ۱۰)" minlength="10" required><button>تغییر رمز</button></form><button id="out">خروج از حساب</button><button class="close">بستن</button></dialog>
+<dialog id="admin"><h2>پنل مدیریت</h2><p id="health"></p><form id="cfg"><label>مدل<input name="model" dir="ltr"></label><label>پیام در ساعت<input name="limit" type="number" min="1" max="500"></label><button>ذخیره</button></form>
+<form id="add"><input name="name" placeholder="نام کاربری" required><input name="pass" type="password" placeholder="رمز (حداقل ۱۰)" autocomplete="new-password" required><select name="role"><option value="user">کاربر عادی</option><option value="teacher">معلم</option></select><button>افزودن</button></form><div id="users"></div><button class="close">بستن</button></dialog>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script><script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script><script src="app.js"></script></body></html>
